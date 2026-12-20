@@ -28,7 +28,7 @@
     "ncp": "^2.0.0",
     "phaser": "^2.4.6",
     "watch": "^0.17.1",
-    "webpack": "^1.12.14"
+    "webpack": "^5.0.0"
   },
   "license": "MIT",
   "private": true,
